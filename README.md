@@ -12,7 +12,7 @@ The project combines original branding, commercial copywriting and responsive in
 ## Project Links
 
 - [Live Demo](https://portfolio.wiredbyweyer.be/projectsShowcase/check-in-jack-torys/)
-- [Portfolio Case Study — Wired by Weyer](https://portfolio.wiredbyweyer.be/projects/check-in-jack-torys)
+- [Portfolio Case Study — Wired by Weyer](https://portfolio.wiredbyweyer.be/projects/check-in-jacktorys)
 
 ## Technology Stack
 

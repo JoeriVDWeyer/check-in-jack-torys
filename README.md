@@ -3,6 +3,8 @@
 
 **React Frontend Development · Branding · 2026**
 
+![Check-in @ Jack & Tory's](hero.png)
+
 A fictional Italian-inspired takeaway restaurant developed as an end-to-end simulation of a commercial client assignment.
 
 The project combines original branding, commercial copywriting and responsive interface design with an interactive takeaway ordering experience.
